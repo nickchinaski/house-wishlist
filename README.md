@@ -1,54 +1,77 @@
 # 🏠 House Wishlist
 
-La lista di tutto quello che serve per la casa nuova, stanza per stanza, con budget, foto e link.
-Vedi un prodotto online, clicchi l'icona nel browser e finisce nella lista, già con nome, prezzo e stanza (li capisce Gemini).
+A list of everything you need for a new home, room by room, with budget, photos and links.
+See a product online, click the icon in your browser, and it lands in the list with its name, price and room already filled in (Gemini works them out).
 
-*A shared shopping list for furnishing a new home: Google Sheets + a small Apps Script web app + a Chrome extension. Gemini (free tier) reads product pages and files each item under the right room. Italian guide below.*
+Built with Google Sheets, a small Apps Script web app and a Chrome extension.
 
-- **Gratis:** Google Sheets, Apps Script e il piano gratuito di Gemini.
-- **Privato:** ognuno ha la sua copia sul proprio Google Drive. La chiave Gemini resta nelle impostazioni dello script, non nel foglio.
-- **In due:** condividi il foglio con il partner come Editor e usate la stessa lista.
+- **Free:** Google Sheets, Apps Script and Gemini's free tier are all you need.
+- **Private:** everyone has their own copy on their own Google Drive. The Gemini key stays in the script's settings, not in the sheet.
+- **For two:** share the sheet with your partner as Editor and you both use the same list.
 
-## Inizia
+## Get started
 
 | | |
 |---|---|
-| 1. Crea la tua lista | [Crea una copia del foglio ↗](https://docs.google.com/spreadsheets/d/1nNgXQRwBtEuTrC0G84SEBZ5U2WfVK6_cUf2_ficSf08/copy) (l'app viene copiata insieme) |
-| 2. Chiave Gemini gratuita | [Google AI Studio ↗](https://aistudio.google.com/apikey) |
-| 3. Estensione per Chrome | [Scarica lo zip ↗](https://drive.google.com/uc?export=download&id=1M59XeUV0NgWn7CxW5uH9lDWO0PFTS8j6) oppure *Code → Download ZIP* qui sopra |
-| Guida completa | [Apri la guida ↗](https://script.google.com/macros/s/AKfycbzESKneL787IbXefKeIk2hGIDDvi1wmr3LX4lbnLJxZa0vsB6N_bMlFIQomaGjRVheY/exec) (anche in [`docs/index.html`](docs/index.html)) |
+| 1. Create your list | [Make a copy of the sheet ↗](https://docs.google.com/spreadsheets/d/1nNgXQRwBtEuTrC0G84SEBZ5U2WfVK6_cUf2_ficSf08/copy) (the app is copied along with it) |
+| 2. Free Gemini key | [Google AI Studio ↗](https://aistudio.google.com/apikey) |
+| 3. Chrome extension | [Download the zip ↗](https://github.com/nickchinaski/house-wishlist/archive/refs/heads/main.zip) (same as *Code → Download ZIP* above) |
 
-### In breve
-1. **Copia il foglio** con il link qui sopra e premi F5. Compare il menu **🏠 House Wishlist**.
-2. **🏠 House Wishlist → 1. Set up the list**: Google chiede il permesso (*Avanzate → Vai a House Wishlist → Consenti*).
-3. **🏠 House Wishlist → 2. Set Gemini API key**: incolla la chiave presa su AI Studio, poi **Test Gemini**.
-4. **Pubblica l'app:** *Estensioni → Apps Script → Esegui il deployment → Nuovo deployment → ⚙ App web*.
-   *Esegui come:* Utente che accede all'app web · *Chi ha accesso:* Chiunque abbia un account Google.
-   Copia l'URL che finisce con **`/exec`**: è la tua lista.
-5. **Estensione:** estrai lo zip, doppio clic su **`INSTALLA House Wishlist.bat`** (Windows) e segui i 3 passaggi.
-   Su Mac: apri `chrome://extensions`, accendi *Modalità sviluppatore* e trascina dentro la cartella `casa-extension`.
-   Al primo clic sull'icona 🏠 incolla il tuo link `/exec`.
+You need a Google account and Chrome on a computer. It takes about 15 minutes, once.
+Do the setup on a **computer**: on a phone Google can't copy the sheet and shows "Sorry, unable to open the file at this time".
 
-### Per i pigri: fallo fare a un'AI
-Se usi un assistente che controlla il browser (per esempio Claude con l'estensione per Chrome), incollagli il testo in
-[`Testo per assistente AI.txt`](Testo%20per%20assistente%20AI.txt). Fa i passaggi 1–4 e si ferma quando servono i tuoi clic
-(autorizzazioni Google e chiave API restano a te).
+### Setup, step by step
 
-## Cosa c'è qui
+1. **Copy the list.** Open the link above and click **Make a copy**. The copy is called "Copy of House Wishlist" and you will always find it in your Google Drive.
+   - *"Sorry, unable to open the file at this time"?* It happens on a phone, or when Chrome is signed in to several Google accounts. Use a computer and, if needed, open the template [from this link](https://docs.google.com/spreadsheets/d/1nNgXQRwBtEuTrC0G84SEBZ5U2WfVK6_cUf2_ficSf08/edit?usp=sharing) and choose **File → Make a copy**. With several accounts: open the link in an incognito window and sign in with your personal account only.
+2. **Set up the list.** In your copy press **F5** (reload). The **🏠 House Wishlist** menu appears at the top.
+   - Click **🏠 House Wishlist → 1. Set up the list**.
+   - Google asks for permission: **Continue** → choose your account → **Advanced** → **Go to House Wishlist (unsafe)** → **Allow**. "Unsafe" only means Google has not reviewed the script: it runs in your account and only touches your sheet.
+   - Run **1. Set up the list** again: the **Items**, **Settings** and **Summary** tabs appear, with 90 things already filled in.
+3. **Get the free Gemini key.** Open [Google AI Studio](https://aistudio.google.com/apikey) → **Create API key** → copy it.
+   - In the sheet: **🏠 House Wishlist → 2. Set Gemini API key** → paste → OK.
+   - Check it with **🏠 House Wishlist → Test Gemini**: it must say **Gemini works**.
+4. **Publish the app.** In the sheet: *Extensions → Apps Script*, then top right *Deploy → New deployment → ⚙ (next to "Select type") → Web app*.
+   - *Execute as:* User accessing the web app · *Who has access:* Anyone with Google account.
+   - Click **Deploy** and copy the **Web app URL**, the one ending in **`/exec`**. That is the link to your list: bookmark it, on your phone too.
+   - If the app stays on "Loading" at first, wait a minute and reload: Google takes a moment to publish it.
+5. **Install the Chrome extension.** Download the zip and extract it (right-click → **Extract All**).
+   - Windows: double-click **`INSTALL House Wishlist.bat`** and follow the 3 steps that appear (turn on "Developer mode", drag the folder into Chrome, pin the 🏠 icon).
+   - Mac, or if the double-click does nothing: open `chrome://extensions`, turn on *Developer mode* and drag the `casa-extension` folder into the page.
+   - The first time you click the 🏠 icon it asks for the link to your list: paste the URL ending in `/exec`.
+6. **If two of you use it.** In the sheet: **Share** → the other person's email → **Editor**. Send them the `/exec` link and the extension zip. They don't need a Gemini key of their own: yours is used.
 
-| Cartella / file | Cosa fa |
+The same guide as a web page is in [`docs/index.html`](docs/index.html) (it is inside the zip: open it in your browser).
+
+### For the lazy: let an AI do it
+If you use an assistant that can control the browser (for example Claude with the Chrome extension), paste it the text in
+[`Prompt for AI assistant.txt`](Prompt%20for%20AI%20assistant.txt). It does steps 1–4 and stops whenever your own clicks are needed
+(Google permissions and the API key stay with you).
+
+## Quick answers
+
+- **Does it cost anything?** No. Google Sheets, Apps Script and Gemini's free tier are enough. No subscription.
+- **Who can see my list?** Only you and the people you add to the sheet as Editor. Every copy is separate: your list lives on your Google Drive.
+- **Which currency are prices in?** Euros by default. From the ⚙ gear at the top of the app you can pick another one ($, £, ₩, ¥ and more); conversion uses the day's Google Finance rates. The starting estimates are rough: replace them with real prices.
+- **A shop can't be read (empty price).** Some shops block automatic reading. Use the extension's 🏠 icon while you are on the product page: it reads the page from your own browser, so it works there too.
+- **Photos don't show in the Google Sheet.** A yellow "Allow access" bar appears at the top of the sheet: click it once. The app shows the photos either way.
+- **"Gemini's free limit is reached".** You sent many requests in a row: wait a minute and try again.
+
+## What's in here
+
+| Folder / file | What it does |
 |---|---|
-| `apps-script/Code.gs` | Il "server": legge e scrive il foglio, chiede a Gemini nome/prezzo/stanza, riceve i prodotti dall'estensione. |
-| `apps-script/Index.html` | L'app web: lista per stanze, priorità, stato, foto, budget, valute (cambi di Google Finance). |
-| `casa-extension/` | Estensione Chrome (Manifest V3): legge la pagina del prodotto dal tuo browser e la salva nella tua lista. |
-| `INSTALLA House Wishlist.bat` + `Installa House Wishlist.html` | Installazione guidata dell'estensione su Windows. |
-| `docs/index.html` | La guida passo passo. |
+| `apps-script/Code.gs` | The "server": reads and writes the sheet, asks Gemini for name/price/room, receives products from the extension. |
+| `apps-script/Index.html` | The web app: list by room, priority, status, photos, budget, currencies (Google Finance rates). |
+| `casa-extension/` | Chrome extension (Manifest V3): reads the product page from your browser and saves it to your list. |
+| `INSTALL House Wishlist.bat` + `Install House Wishlist.html` | Guided install of the extension on Windows. |
+| `docs/index.html` | The step-by-step guide as a web page. |
 
-### Note
-- I prezzi sono salvati in won coreani (₩) e mostrati nella valuta scelta dalla rotellina ⚙ dell'app (di base euro).
-- Alcuni negozi bloccano la lettura automatica: in quel caso usa l'estensione, che legge la pagina dal tuo browser.
-- Apps Script elimina tutto ciò che segue `//` nel JavaScript delle pagine HTML: se modifichi `Index.html`, non usare `//` dentro regex o template string.
-- Dopo aver modificato il codice: *Esegui il deployment → Gestisci deployment → ✏️ → Nuova versione*. L'URL resta lo stesso.
+### Notes
+- Prices are stored in Korean won (₩) and shown in the currency chosen from the ⚙ gear in the app (euros by default).
+- Some shops block automatic reading: in that case use the extension, which reads the page from your browser.
+- Apps Script strips everything after `//` in the JavaScript of HTML pages: if you edit `Index.html`, don't use `//` inside a regex or a template string.
+- After changing the code: *Deploy → Manage deployments → ✏️ → New version*. The URL stays the same.
 
-## Licenza
-MIT, vedi [LICENSE](LICENSE).
+## License
+MIT, see [LICENSE](LICENSE).

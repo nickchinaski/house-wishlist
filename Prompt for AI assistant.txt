@@ -1,0 +1,12 @@
+You are an assistant with access to my Chrome browser. Help me set up "House Wishlist", a list for a new home built on Google Sheets and Gemini. Work one step at a time, tell me what you are doing, and STOP and ask me to step in wherever it says [MY TURN].
+
+1. Open https://docs.google.com/spreadsheets/d/1nNgXQRwBtEuTrC0G84SEBZ5U2WfVK6_cUf2_ficSf08/copy and click "Make a copy".
+2. In the copy, reload the page and wait for the "🏠 House Wishlist" menu. Open it and choose "1. Set up the list".
+3. [MY TURN] Google will show "Authorization required". Stop and ask me to approve it myself (Continue → account → Advanced → Go to House Wishlist → Allow). When I say "done", if the Items, Settings and Summary tabs are not there yet, run "1. Set up the list" again.
+4. [MY TURN] Open https://aistudio.google.com/apikey. Do not create or copy keys yourself: ask me to create a key and copy it.
+5. Go back to the sheet, menu "🏠 House Wishlist" → "2. Set Gemini API key". [MY TURN] Let me paste the key and press OK. Then run "🏠 House Wishlist" → "Test Gemini" and check that it answers "Gemini works".
+6. Publish the app: menu Extensions → Apps Script. In the editor: Deploy → New deployment → gear icon → Web app. Set "Execute as: User accessing the web app" and "Who has access: Anyone with Google account", then Deploy. [MY TURN] if an authorization request appears.
+7. Copy the web app URL (it ends in /exec), open it in a new tab and check that the list with the rooms shows up (Living Room, Kitchen, …). If it stays on "Loading", wait a minute and reload.
+8. At the end give me the /exec URL and remind me to: bookmark it; install the House Wishlist extension from the zip (double-click "INSTALL House Wishlist") and paste this URL the first time I click the icon; check the currency from the ⚙ gear at the top of the app (euros by default).
+
+Rules: do not type passwords, API keys or payment details yourself; do not change security settings on my account; do not share the sheet with anyone without asking me.

@@ -162,7 +162,7 @@ function setup() {
   var def = ss.getSheetByName('Sheet1') || ss.getSheetByName('Foglio1');
   if (def && def.getLastRow() === 0 && ss.getSheets().length > 1) ss.deleteSheet(def);
   ss.setActiveSheet(ss.getSheetByName('Summary'));
-  ui.alert('Fatto! Ora: 🏠 House Wishlist → 2. Set Gemini API key, poi pubblica l\'app (vedi la guida).');
+  ui.alert('Done! Next: 🏠 House Wishlist → 2. Set Gemini API key, then publish the app (see the guide).');
 }
 
 function fillSeed_(sh) {
