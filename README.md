@@ -16,6 +16,7 @@ Built with Google Sheets, a small Apps Script web app and a Chrome extension.
 | 1. Create your list | [Make a copy of the sheet ↗](https://docs.google.com/spreadsheets/d/1nNgXQRwBtEuTrC0G84SEBZ5U2WfVK6_cUf2_ficSf08/copy) (the app is copied along with it) |
 | 2. Free Gemini key | [Google AI Studio ↗](https://aistudio.google.com/apikey) |
 | 3. Chrome extension | [Download the zip ↗](https://github.com/nickchinaski/house-wishlist/archive/refs/heads/main.zip) (same as *Code → Download ZIP* above) |
+| Full guide | [Open the guide ↗](https://nickchinaski.github.io/house-wishlist/) |
 
 You need a Google account and Chrome on a computer. It takes about 15 minutes, once.
 Do the setup on a **computer**: on a phone Google can't copy the sheet and shows "Sorry, unable to open the file at this time".
@@ -41,7 +42,7 @@ Do the setup on a **computer**: on a phone Google can't copy the sheet and shows
    - The first time you click the 🏠 icon it asks for the link to your list: paste the URL ending in `/exec`.
 6. **If two of you use it.** In the sheet: **Share** → the other person's email → **Editor**. Send them the `/exec` link and the extension zip. They don't need a Gemini key of their own: yours is used.
 
-The same guide as a web page is in [`docs/index.html`](docs/index.html) (it is inside the zip: open it in your browser).
+The same guide as a web page, with buttons to copy the links: [nickchinaski.github.io/house-wishlist](https://nickchinaski.github.io/house-wishlist/) (source in [`docs/index.html`](docs/index.html)).
 
 ### For the lazy: let an AI do it
 If you use an assistant that can control the browser (for example Claude with the Chrome extension), paste it the text in
