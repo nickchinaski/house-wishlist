@@ -2,7 +2,7 @@
  * New Home Shopping List — Google Apps Script backend.
  * Data lives in this Google Sheet (tabs "Items", "Settings", "Summary").
  * Link auto-filing uses the Gemini API (Flash-Lite by default).
- * Setup steps are in ISTRUZIONI.md.
+ * Setup steps are in the README.
  */
 
 var ROOMS = ['Living Room', 'Kitchen', 'Bedroom', 'Bathroom', 'Studio', 'Household'];
